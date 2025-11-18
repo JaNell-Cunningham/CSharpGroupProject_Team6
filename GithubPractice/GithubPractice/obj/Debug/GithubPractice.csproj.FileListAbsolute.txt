@@ -1,0 +1,11 @@
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\bin\Debug\GithubPractice.exe.config
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\bin\Debug\GithubPractice.exe
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\bin\Debug\GithubPractice.pdb
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.csproj.AssemblyReference.cache
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.Form1.resources
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.Properties.Resources.resources
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.csproj.GenerateResource.cache
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.csproj.CoreCompileInputs.cache
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.exe
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.pdb
+C:\Users\shajl\source\repos\CSharpGroupProject_Team6\GithubPractice\GithubPractice\obj\Debug\GithubPractice.exe.config
